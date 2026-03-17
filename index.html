@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>「Decomiku LIVE」特辑｜DECO*27讲述前所未闻的舞台幕后与对粉丝的情感</title>
+    
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lazywasabi/line-seed-jp-webfont@main/line-seed-jp.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Material 3 Configuration & Tailwind Setup -->
+    <style>
+        :root {
+            /* Light Theme based on #39C5BB */
+            --md-sys-color-primary: #006A64;
+            --md-sys-color-on-primary: #FFFFFF;
+            --md-sys-color-primary-container: #39C5BB; /* User's theme color */
+            --md-sys-color-on-primary-container: #00201D;
+            --md-sys-color-secondary: #4A6360;
+            --md-sys-color-on-secondary: #FFFFFF;
+            --md-sys-color-secondary-container: #CCE8E4;
+            --md-sys-color-on-secondary-container: #05201D;
+            --md-sys-color-background: #F4FAFA;
+            --md-sys-color-on-background: #161D1C;
+            --md-sys-color-surface: #F4FAFA;
+            --md-sys-color-on-surface: #161D1C;
+            --md-sys-color-surface-variant: #DAE5E3;
+            --md-sys-color-on-surface-variant: #3F4948;
+            --md-sys-color-surface-container: #E8F0EF;
+            --md-sys-color-surface-container-high: #E2EAE9;
+            --md-sys-color-outline: #6F7978;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                /* Dark Theme based on #39C5BB */
+                --md-sys-color-primary: #52DBCF;
+                --md-sys-color-on-primary: #003733;
+                --md-sys-color-primary-container: #00504B;
+                --md-sys-color-on-primary-container: #72F8EC;
+                --md-sys-color-secondary: #B0CCC8;
+                --md-sys-color-on-secondary: #1C3532;
+                --md-sys-color-secondary-container: #334B49;
+                --md-sys-color-on-secondary-container: #CCE8E4;
+                --md-sys-color-background: #0E1514;
+                --md-sys-color-on-background: #DEE4E2;
+                --md-sys-color-surface: #0E1514;
+                --md-sys-color-on-surface: #DEE4E2;
+                --md-sys-color-surface-variant: #3F4948;
+                --md-sys-color-on-surface-variant: #BEC9C7;
+                --md-sys-color-surface-container: #1A2120;
+                --md-sys-color-surface-container-high: #242C2B;
+                --md-sys-color-outline: #899391;
+            }
+        }
+
+        body {
+            background-color: var(--md-sys-color-background);
+            color: var(--md-sys-color-on-background);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Material Symbols style fix */
+        .material-symbols-rounded {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        /* Expressive Image treatments */
+        .m3-image-card {
+            border-radius: 28px;
+            overflow: hidden;
+            transition: transform 0.3s cubic-bezier(0.2, 0, 0, 1);
+        }
+        .m3-image-card:hover {
+            transform: scale(1.01);
+        }
+        
+        .iframe-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            border-radius: 28px;
+            overflow: hidden;
+            background-color: var(--md-sys-color-surface-variant);
+        }
+        .iframe-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+    </style>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        m3: {
+                            primary: 'var(--md-sys-color-primary)',
+                            onPrimary: 'var(--md-sys-color-on-primary)',
+                            primaryContainer: 'var(--md-sys-color-primary-container)',
+                            onPrimaryContainer: 'var(--md-sys-color-on-primary-container)',
+                            secondary: 'var(--md-sys-color-secondary)',
+                            onSecondary: 'var(--md-sys-color-on-secondary)',
+                            secondaryContainer: 'var(--md-sys-color-secondary-container)',
+                            bg: 'var(--md-sys-color-background)',
+                            onBg: 'var(--md-sys-color-on-background)',
+                            surface: 'var(--md-sys-color-surface)',
+                            onSurface: 'var(--md-sys-color-on-surface)',
+                            surfaceVariant: 'var(--md-sys-color-surface-variant)',
+                            onSurfaceVariant: 'var(--md-sys-color-on-surface-variant)',
+                            surfaceContainer: 'var(--md-sys-color-surface-container)',
+                            surfaceContainerHigh: 'var(--md-sys-color-surface-container-high)',
+                            outline: 'var(--md-sys-color-outline)',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'LINESeedJP', 'Noto Sans SC', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans selection:bg-m3-primaryContainer selection:text-m3-onPrimaryContainer">
+
+    <!-- Top App Bar -->
+    <header class="sticky top-0 z-50 w-full bg-m3-bg/80 backdrop-blur-md border-b border-m3-outline/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <span class="font-bold text-lg tracking-tight">Decomiku LIVE 特辑</span>
+            </div>
+            <div class="flex items-center">
+                <a href="#interview" class="hidden sm:inline-flex items-center gap-2 bg-m3-primaryContainer text-m3-onPrimaryContainer px-5 py-2 rounded-full font-bold text-sm hover:brightness-105 transition">
+                    阅读访谈
+                    <span class="material-symbols-rounded text-sm">arrow_downward</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pb-24">
+        <!-- Hero Section -->
+        <article class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-8">
+            <div class="mb-10 text-left">
+                <p class="text-m3-primary font-bold tracking-widest uppercase text-sm mb-4">Interview / Live Report</p>
+                <h1 class="text-3xl sm:text-4xl md:text-5xl font-black leading-tight tracking-tight mb-8 text-balance">
+                    「Decomiku LIVE」特辑 <span class="text-m3-primary">DECO*27</span>讲述前所未闻的舞台幕后与对粉丝的情感
+                </h1>
+            </div>
+            
+            <div class="m3-image-card shadow-lg mb-12">
+                <img src="https://deco.btm-m.site/header.jpg" alt="Decomiku LIVE Header" class="w-full h-auto object-cover">
+            </div>
+
+            <!-- Lead Paragraph -->
+            <div class="max-w-3xl mx-auto space-y-6 text-lg sm:text-xl text-m3-onSurfaceVariant leading-relaxed font-medium">
+                <p>
+                    由术力口P（VOCALOID制作人）DECO*27制作的“DECO*27专属规格”初音未来——Decomiku（デコミク），其首次3D个人演唱会「Decomiku LIVE starring 初音未来『Hello』Produced by DECO*27 / OTOIRO」于2月14日在东京国立代代木竞技场第一体育馆举行。
+                </p>
+                <p>
+                    跨越VOCALOID圈子、深受各个世代喜爱的合成语音软件初音未来，被术力口P构建为自己专属规格的角色，并用自己的歌曲举办演唱会，这可谓是前所未闻的创举。Decomiku分为表现“明朗流行”一面的Decomiku（Lightness）和表现“暗黑病态”一面的Decomiku（Darkness）两人，她们以各自充满个性的舞台表演让座无虚席的会场沸腾起来。
+                </p>
+                <p>
+                    音乐Natalie在「Decomiku LIVE」结束后直接采访了DECO*27，请他讲述了创立「Decomiku LIVE」项目的经过、在演出表现上的坚持，以及对初音未来的情感。
+                </p>
+                <p class="text-base text-m3-outline mt-8">
+                    取材・撰文 / 仓嶌孝彦，DECO*27摄影 / 梁濑玉实，演唱会摄影 / 山副圭吾（LENSMAN Inc.）、今元秀明（Studio3969）*
+                </p>
+            </div>
+        </article>
+
+        <!-- Definition Cards Section -->
+        <section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-m3-surfaceContainer rounded-[32px] overflow-hidden flex flex-col shadow-sm">
+                    <img src="https://deco.btm-m.site/miku.jpg" alt="初音未来" class="w-full h-64 object-cover">
+                    <div class="p-8 flex-1">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="material-symbols-rounded text-m3-primary">mic</span>
+                            <h2 class="text-2xl font-bold text-m3-onSurface">「初音未来」是什么？</h2>
+                        </div>
+                        <p class="text-m3-onSurfaceVariant leading-relaxed">
+                            由Crypton Future Media株式会社开发的软件，只要输入歌词和旋律，任何人都可以让她唱歌。大批创作者使用初音未来创作音乐并发布到互联网上，一跃成为一种流行风潮。作为角色也备受瞩目，如今作为虚拟歌手在周边商品开发、举办演唱会等多方面活跃，其人气已蔓延至全世界。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-m3-surfaceContainer rounded-[32px] overflow-hidden flex flex-col shadow-sm">
+                    <img src="https://deco.btm-m.site/decomiku.jpg" alt="Decomiku" class="w-full h-64 object-cover">
+                    <div class="p-8 flex-1">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="material-symbols-rounded text-m3-primary">star</span>
+                            <h2 class="text-2xl font-bold text-m3-onSurface">Decomiku是什么？</h2>
+                        </div>
+                        <p class="text-m3-onSurfaceVariant leading-relaxed">
+                            DECO*27专属规格的初音未来。分为2023年5月18日诞生、表现DECO*27歌曲中“轻快可爱”一面的Decomiku（Lightness），以及2024年3月9日诞生、反映“暗黑病态”情感的Decomiku（Darkness）两人。她们以YouTube为首的SNS为中心发布舞蹈等视频。此外，还开展了周边贩卖、LINE表情包、短篇漫画企划「Decomiku Comic」、与蛋白粉联动等丰富多彩的媒体活动。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interview Section -->
+        <section id="interview" class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            
+            <div class="flex items-center gap-4 mb-16 border-b border-m3-outline/20 pb-6">
+                <span class="material-symbols-rounded text-5xl text-m3-primary">format_quote</span>
+                <h2 class="text-4xl font-black text-m3-onSurface">DECO*27 采访</h2>
+            </div>
+
+            <!-- Q&A 1 -->
+            <h3 class="text-3xl font-bold text-m3-primary mb-8 mt-16 leading-tight">被Miku拯救了两次</h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+                <img src="https://deco.btm-m.site/live_1.jpg" alt="Live 1" class="w-full h-auto m3-image-card object-cover">
+                <img src="https://deco.btm-m.site/live_2.webp" alt="Live 2" class="w-full h-auto m3-image-card object-cover">
+            </div>
+
+            <div class="space-y-8">
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──「Decomiku LIVE」结束后，请谈谈您现在最直率的感受。
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        去年年底的时候，为了演唱会而进行的Miku调音、MC环节、歌曲中要让她说什么等我的个人工作就已经告一段落了。所以在正式演出前，我一直在想象来看演唱会的大家会有什么样的反应。平安结束演唱会后，看到大家如我所想的那样热情高涨，我终于松了一口气，这就是我现在的心情。
+                    </p>
+                </div>
+
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──在官方场刊中写道，您是受到10多年前看过的「Magical Mirai（魔法未来）」演唱会的启发才策划了这次公演。能再跟我们讲讲举办的经过吗？
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        当时的自己有点处于职业倦怠期（燃烧殆尽综合征）。活动了大概5年左右，觉得“作为DECO*27想做的事情已经全部做完了”。就在那时，我去看「Magical Mirai」时，看到台上演出了我的「ゆめゆめ (Yume Yume)」，看到观众们那么高兴的样子，我就觉得“既然有人因为我创作的东西而这么开心，那我就必须再多做一点才行啊”。从那以后，比起为了自己的目标，想要报恩的心情变得更加强烈了。那时候虽然还没有具体的构想，但我就想着如果有一天能制作一场像拯救了我的「Magical Mirai」那样的演唱会就好了。
+                    </p>
+                </div>
+
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──对DECO*27先生来说，当时的「Magical Mirai」也是一种拯救呢。
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        我被Miku拯救过两次。第一次是遇到Miku的时候。作为自我表达的场所，产生了和Miku一起走下去这个选项，这对我来说是一种拯救。第二次就是看「Magical Mirai」的时候。从那时起，“演唱会”这个概念开始存在于我的脑海中，并延续到了之后的歌曲创作中。
+                    </p>
+                </div>
+            </div>
+
+            <img src="https://deco.btm-m.site/deco_1.webp" alt="DECO*27 Portrait" class="w-full h-auto m3-image-card my-12 object-cover">
+
+
+            <!-- Q&A 2 -->
+            <h3 class="text-3xl font-bold text-m3-primary mb-8 mt-16 leading-tight">2014年起有意识地为演唱会写歌</h3>
+
+            <div class="space-y-8">
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──意识到演唱会这一点，对您的歌曲创作有影响吗？
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        这是我在举办「Decomiku LIVE」之前一直保密的事情，其实对歌曲制作有很大的影响。具体来说，从2014年左右发布「ストリーミングハート (Streaming Heart)」开始，歌曲中就加入了互动呼应（Call & Response）。从那以后，无论是摇滚风格还是可爱风格的歌曲，我都会有意识地创作融入观众可以参与进去的段落的歌曲。
+                    </p>
+                </div>
+            </div>
+
+            <div class="iframe-container my-8 shadow-md">
+                <iframe src="https://www.youtube.com/embed/9DD6JvY06Ok" title="DECO*27 - ストリーミングハート feat. 初音ミク" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+
+            <div class="space-y-8">
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──10多年前就开始了！？
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        是的。不仅是互动呼应，比如当我想象演唱会的歌单时，觉得缺乏受欢迎的可爱系歌曲，于是就创作了「ヴァンパイア (Vampire)」和「ラビットホール (Rabbit Hole)」。那个时候，我创作的曲风突然发生了改变，大家可能都很惊讶，但那其实是为了演唱会做准备的。如果在发表的时候就说“演唱会需要这样的歌曲”，粉丝们大概无法接受吧，所以我一直把这件事藏在心里，打算等演唱会举办后再在采访中说出来（笑）。
+                    </p>
+                </div>
+            </div>
+
+            <div class="iframe-container my-8 shadow-md">
+                <iframe src="https://www.youtube.com/embed/eSW2LVbPThw" title="DECO*27 - ラビットホール feat. 初音ミク" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+
+            <div class="space-y-8">
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──至今为止也有很多术力口P以各种形式举办过演唱会，但准备了自己专属规格的初音未来的，DECO*27先生应该是第一人。
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        作为术力口P，思考如何展现初音未来、如何包装她，是我的工作。如果能让更多人看到Miku，我甚至希望他们能利用我的歌曲。不同的术力口P有各种各样的演唱会风格，我觉得每一种都是正确答案，但就我而言，像创作歌手那样自己唱歌举办演唱会并不在我的选项里。虽然脑海中曾闪过一个念头：在「Decomiku LIVE」最后演奏「愛言葉V (爱言叶Ⅴ)」时，我拿着吉他惊喜登场。这样或许会有粉丝感到高兴，但如果焦点聚集在我身上，那就不能称之为Decomiku的演唱会了。正因为如此，我决定完全退居幕后，绝不登台。
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-12">
+                <img src="https://deco.btm-m.site/deco_2.webp" alt="DECO*27 Interview 2" class="w-full h-auto m3-image-card object-cover">
+                <img src="https://deco.btm-m.site/deco_3.webp" alt="DECO*27 Interview 3" class="w-full h-auto m3-image-card object-cover">
+            </div>
+
+
+            <!-- Q&A 3 -->
+            <h3 class="text-3xl font-bold text-m3-primary mb-8 mt-16 leading-tight">重现了因为吉他琴身较轻导致琴头下坠的细节</h3>
+
+            <div class="space-y-8">
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──关于作为合成语音软件的初音未来，术力口P们将其打造成自己的专属规格已经成为常态；但是把作为“角色”的初音未来定制成专属规格并举办演唱会，这种尝试相当罕见，在某些情况下，我感觉甚至可能会出现与粉丝“理解偏差（OOC）”的情况。
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        在将其具体化的过程中，我个人并没有感到特别不安。原因在于，我很早以前就在通过歌曲进行测试了。比如赋予像「ヴァンパイア (Vampire)」这样的歌曲类似专属角色歌的作用，观察粉丝会产生怎样的印象。这不仅限于曲风方面，还包括尝试将MV中出现的Miku的视觉形象稍微做成独有的特征。结合类似角色歌的尝试，仔细确认看了这个MV的人是否会产生“也许真的有这样一个Miku存在”的想法，并细致地检查听众们的反应。
+                    </p>
+                </div>
+            </div>
+
+            <div class="iframe-container my-8 shadow-md">
+                <iframe src="https://www.youtube.com/embed/e1xCOsgWG0M" title="DECO*27 - ヴァンパイア feat. 初音ミク" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+
+            <div class="space-y-8">
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──看到这些反应后，您判断制作「Decomiku」是没有问题的。
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        是的。还有就是，好不容易做了一个专属的Miku，如果不能很好地体现DECO*27的特色，就会让人觉得“那用官方的Miku不就好了”。不过，到底要融入多少专属元素的尺度，我确实很烦恼。经过反复试错的结果是，把Decomiku这个存在推向世人时的不安感消失了。另外也有社会风潮的影响。疫情之后，Vtuber等风潮兴起，每个人用自己的3D模型发布短视频的文化也变得普遍，我觉得接受Decomiku这种表现形式的土壤已经形成了。
+                    </p>
+                </div>
+
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──这样诞生的Decomiku，有表现“明朗流行”一面的Decomiku（Lightness）和表现“暗黑病态”一面的Decomiku（Darkness）两人。为什么需要两个人呢？
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        最先诞生的是Lightness这个开朗的孩子，是配合像「ラビットホール (Rabbit Hole)」这样可爱的歌曲制作的。但是，在各种尝试中，当思考Lightness能否最大限度地表现出像「ヒバナ (火花)」「ゴーストルール (幽灵法则 / GHOST RULE)」这样的摇滚歌曲时，我心里觉得有些说不通。于是，在不到一年的时间里，我又制作了另一个Decomiku，也就是Darkness。因为变成了两个人，就必须强烈地突出各自的角色属性，所以为了让初次见到的人一眼就能想象出“这个角色大概是这种性格吧”，我进行了相当浓墨重彩的监修和塑造。
+                    </p>
+                </div>
+            </div>
+
+            <img src="https://deco.btm-m.site/live_3.webp" alt="Live Darkness" class="w-full h-auto m3-image-card my-12 object-cover">
+
+            <div class="space-y-8">
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──有着乐队中吉他主唱般气质的Darkness，以及擅长舞蹈表演的Lightness，这种个性也浓墨重彩地体现在了演唱会上。
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        大家能这么觉得真是太好了。特别是演唱会开场Darkness的表演，我下了很大的功夫。我觉得作为吉他主唱，如果表现得半吊子，粉丝肯定无法接受，所以我们在Darkness背上吉他时琴头下垂的动作、以及松开吉他背在身后煽动气氛时吉他的倾斜度等方面都非常考究。Darkness可以边弹吉他边唱歌，所以在乐器细节和表演上投入了很多精力；而Lightness还不太擅长弹吉他，所以我故意保留了她一些生硬的动作。
+                    </p>
+                </div>
+
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──相比Darkness作为吉他主唱接连表演歌曲，Lightness弹吉他的只有「サラマンダー (Salamander)」这一首呢。其余都是以舞蹈表演为中心。
+                    </p>
+                </div>
+            </div>
+
+            <div class="iframe-container my-8 shadow-md">
+                <iframe src="https://www.youtube.com/embed/-H2PCK7DJsQ" title="DECO*27 - サラマンダー feat. 初音ミク" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+
+            <div class="space-y-8">
+                <div>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        没错。而且，Lightness弹吉他时会看着手部。进行大幅度的品位移动时，会低头确认位置。两者之间有很多这样的区别。
+                    </p>
+                </div>
+            </div>
+
+
+            <!-- Q&A 4 -->
+            <h3 class="text-3xl font-bold text-m3-primary mb-8 mt-16 leading-tight">如何让“活生生”的Decomiku站上舞台</h3>
+
+            <div class="space-y-8">
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──就听到这里的话来说，Lightness是擅长舞蹈表演的对吧。
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        也不仅仅是因为擅长，Lightness的背景设定是：在演唱会到来之前拼命练习，舞蹈才变得这么好的。我想打造一个能让人感受到这种努力过程的舞台，这种想法也体现在了吉他和舞蹈的表现在。在舞蹈方面两个人其实都很优秀，但在「ハオ (好)」和「愛言葉V (爱言叶V)」中，更容易传达和表现出两人的个性。
+                    </p>
+                </div>
+
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──因为在演唱会中，Lightness和Darkness并肩表演的就是「ハオ (好)」和「愛言葉V (爱言叶V)」这两首歌呢。
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        是的。打拍子的方式和细微的动作都不一样。性格的差异也体现在动作上，通过这两首歌就能看出来。还有一点。关于合唱曲，我真的为了两人合唱而重新调音了两人份的Miku歌声。基本上Lightness和Darkness的唱法是一样的，但唯独在合唱的地方做出了明确的区别。在演唱会中要分辨出“这边是Lightness的声音”可能很难，但我觉得成功营造出了“两人在一起唱歌的感觉”。
+                    </p>
+                </div>
+            </div>
+
+            <div class="iframe-container my-8 shadow-md">
+                <iframe src="https://www.youtube.com/embed/3GzRDW3hZ1k" title="DECO*27 - ハオ feat. 初音ミク" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+
+            <div class="space-y-8">
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──那种“在唱歌的感觉”也体现在细节上呢。比如，演唱中Lightness会肩膀起伏地喘气。
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        对的。Lightness的体力比较差。另一方面，Darkness则不会用肩膀喘气，我们在这类细节上也非常讲究。
+                    </p>
+                </div>
+
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──关于调音的话题，我听说为了这次演唱会，您把所有歌曲的调音都重做了一遍。
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        是的。在举办演唱会的过程中，这可能是最辛苦的一件事了。不管怎么拼命，一首VOCALOID歌曲的调音也要花两三个工作日。因为有27首歌，所以大概花费了相当于制作两张专辑的作业时间（笑）。
+                    </p>
+                </div>
+
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──作为方法论，其实也可以直接播放过去制作的VOCALOID音源的吧。为什么还要那么执着地重做呢？
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        因为「Decomiku LIVE」的主题是“让活着的Decomiku站在舞台上”，所以在主唱状态不统一的情况下演唱，我自己会感到违和感。不能把制作时期不同的东西放在同一场演唱会里展示，所以作为“2026年2月14日的Decomiku”，我对所有的歌曲都进行了重新的调整。这还只是假设，比如说如果将来再次举办「Decomiku LIVE」，我想我会把所有的调音再重新做一遍。不然的话就不能称之为“活着”了。
+                    </p>
+                </div>
+            </div>
+
+            <img src="https://deco.btm-m.site/deco_4.webp" alt="DECO*27 Portrait 4" class="w-full h-auto m3-image-card my-12 object-cover">
+
+
+            <!-- Q&A 5 -->
+            <h3 class="text-3xl font-bold text-m3-primary mb-8 mt-16 leading-tight">敢挺起胸膛说是“满分”的歌单</h3>
+
+            <div class="space-y-8">
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──演唱会的歌单是怎么决定的？
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        演唱会开场的「Reunion」和「アンドロイドガール (Android Girl)」是很久以前就决定好的。这和第6张专辑「アンドロイドガール (Android Girl)」的开头结构是一样的，这首也是在制作时就意识到了演唱会。另外，最后要献上新曲「愛言葉V (爱言叶V)」也是决定好的，所以我就在这个框架内思考中间部分该怎么构成。基本上是按区块来构成的，从开场到「ヒバナ -Reloaded- (火花 -Reloaded-)」「ゴーストルール (Ghost Rule)」「キメラ (Chimera)」是Darkness的摇滚区，Lightness在「サラマンダー (Salamander)」中承接摇滚的势头，然后展开直到「妄想感傷代償連盟 (妄想感伤代偿联盟)」的舞蹈区，像这样。
+                    </p>
+                </div>
+            </div>
+
+            <div class="iframe-container my-8 shadow-md">
+                <iframe src="https://www.youtube.com/embed/uFRPeiAEO0M" title="DECO*27 - アンドロイドガール feat. 初音ミク" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+
+            <div class="space-y-8">
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──应该也有很多忍痛未能选入歌单的曲目吧。
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        我意识到的是，要打造一场让任何年代的人都能享受的演唱会。如果只唱最近的热门歌曲，老粉可能会觉得寂寞；如果只唱老歌，最近才喜欢上我的粉丝就会觉得无聊。我自己是每个年代的每首歌都喜欢，但在考虑粉丝的时候，我努力克制自己的私欲，客观审视，试图制定出一个能让所有观众都乐在其中的歌单。当然每个人都有各自的喜好，但作为首次举办的「Decomiku LIVE」的歌单，我敢挺起胸膛说，这是一份满分的内容。
+                    </p>
+                </div>
+
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──结果演出了27首歌曲，这般数量能收在90分钟的长度内也令人惊讶。演唱会体验的浓密程度自不必说，几乎不间断地演奏高难度歌曲的乐队成员也非常厉害。
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        在举办演唱会时，我唯一确定的是拜托晶酱（堀江晶太 / PENGUIN RESEARCH）担任贝斯手和乐队指挥（Band Master）。得到晶酱的同意后，他问我“对成员有什么要求吗？”，我回答“希望能召集最强的成员，完美演奏我想做的歌单。具体找谁，我想交托给既是专业人士也是乐团指挥的晶酱”，结果他真的给我找来了“最强”阵容。在演唱会前一天的彩排上，我跟乐队成员们说：“让大家演奏这么难弹的曲子，而且曲间休息这么短，真的很抱歉。”晶酱回了句“不，真是没开玩笑的难”。这句话把所有的辛苦都概括了（笑）。
+                    </p>
+                </div>
+
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──27首歌90分钟就已经很惊人了，更何况还是昼夜2场公演。
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        晚上的公演结束后，大家的魂都快飞了。我真的非常感谢乐队成员们。
+                    </p>
+                </div>
+            </div>
+
+            <!-- Band Images Grid -->
+            <div class="mt-12 space-y-4">
+                <img src="https://deco.btm-m.site/band_big.webp" alt="Band Big" class="w-full h-auto m3-image-card object-cover">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <img src="https://deco.btm-m.site/band_small_1.webp" alt="Band Small 1" class="w-full h-auto m3-image-card object-cover">
+                    <img src="https://deco.btm-m.site/band_small_2.webp" alt="Band Small 2" class="w-full h-auto m3-image-card object-cover">
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <img src="https://deco.btm-m.site/band_small_3.avif" alt="Band Small 3" class="w-full h-auto m3-image-card object-cover">
+                    <img src="https://deco.btm-m.site/band_small_4.avif" alt="Band Small 4" class="w-full h-auto m3-image-card object-cover">
+                </div>
+            </div>
+
+
+            <!-- Q&A 6 -->
+            <h3 class="text-3xl font-bold text-m3-primary mb-8 mt-16 leading-tight">作为职业生涯锚点的「愛言葉V (爱言叶V)」</h3>
+
+            <div class="space-y-8">
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──为演唱会画上句号的「愛言葉V (爱言叶V)」，也是在演唱会上首次演唱的新曲。
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        DECO*27的内容基本上是可以免费享受的。MV全都上传在YouTube上，所以喜欢的歌曲和视频都可以免费观看。但演唱会就不是这样了，这次的SS席门票就要1万日元以上。正因为大家是花钱来看的，我绝不能辜负他们对这一天的期待以及对演唱会的憧憬。所以「愛言葉V (爱言叶V)」的制作，比以往更加面向粉丝。与之前的「愛言葉」系列相比，我觉得这首歌的结构更能让人分享“我们当时在一起呢”的感受。
+                    </p>
+                </div>
+
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──「愛言葉V (爱言叶V)」的编曲由kz (livetune) 先生参与，这应该也是一个话题点。kz先生也是促使DECO*27先生开始做术力口P的契机人物。
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        因为我最开始说的“第一次被拯救的故事”，就是听了kz先生的「Packaged」啊。这次拜托他做「愛言葉V (爱言叶V)」的编曲时，我向他传达了自己一路走来积累的东西，以及对演唱会和Miku的热烈情感。
+                    </p>
+                </div>
+
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──把歌曲交给kz先生后，声音本身发生了怎样的变化？
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        变得非常棒。接触到kz先生制作的声音，我刚开始做VOCALOID时那段闪闪发光的记忆就复苏了。在「愛言葉V (爱言叶V)」之前我尝试过各种曲风的创作，今后也打算不断挑战新曲风，但因为有了kz先生的参与，这首歌在好的意义上呈现出了一种能让人感受到原点的效果。我觉得这为DECO*27的职业生涯打下了一个很好的锚点。
+                    </p>
+                </div>
+            </div>
+
+            <div class="iframe-container my-8 shadow-md">
+                <iframe src="https://www.youtube.com/embed/hK82hfN_ymQ" title="DECO*27 - 愛言葉V feat. 初音ミク" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+
+
+            <!-- Q&A 7 -->
+            <h3 class="text-3xl font-bold text-m3-primary mb-8 mt-16 leading-tight">世界上没有比我更喜欢DECO*27的人了</h3>
+
+            <div class="space-y-8">
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──在「Decomiku LIVE」中，DECO*27先生不仅有术力口P的一面，还有作为主办公司OTOIRO一员的立场。作为主办方，您有什么特别注意的事情吗？
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        在举办「Decomiku LIVE」时，我有两个目标。第一是在创意方面，要展现能让大家感受到“Decomiku是活着的”这一主题的演出和表演。另一点是，像「Decomiku LIVE」这样的商业演出，为了能作为一门生意好好地持续下去，绝对不能出现赤字。我有自信这两点都切实达成了，所以可以说这次的演唱会大获成功。唯一没能实现的，就是因为是首次举办，所以地点只有东京。如果以后还有机会办演唱会，我希望能多增加一些举办地点。
+                    </p>
+                </div>
+            </div>
+
+            <div class="mt-8 space-y-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <img src="https://deco.btm-m.site/live_small_1.webp" alt="Live Small 1" class="w-full h-auto m3-image-card object-cover">
+                    <img src="https://deco.btm-m.site/live_small_2.jpg" alt="Live Small 2" class="w-full h-auto m3-image-card object-cover">
+                </div>
+                <img src="https://deco.btm-m.site/live_big.webp" alt="Live Big" class="w-full h-auto m3-image-card object-cover">
+            </div>
+
+            <div class="space-y-8 mt-12">
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──您觉得今后像「Decomiku LIVE」这样，由专属的3DCG模型来演绎一位术力口P的歌曲的活动会增加吗？
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        我觉得肯定会出现的，但这非常非常辛苦哦。如果只是抱着玩玩的心态，我不推荐（笑）。比起盲目追随我做过的事，大家各自的创作者脑海里想做的事情，只要拼死努力都是可以实现的。我想我这次已经证明了这一点。不要放弃，坚持追逐目标就会有好事发生，我真的觉得初音未来充满了梦想。
+                    </p>
+                </div>
+
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──DECO*27先生为什么能够“拼死努力”呢？
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        因为我自己想做。说得更直白点，因为我自己就是DECO*27的超级粉丝。全世界上恐怕没有比我更喜欢DECO*27的人了，即使是聚集在会场的各位观众（笑）。我敢断言，如果没有这份热爱，这场演唱会是不可能实现的。我有自信，绝不会出现与粉丝的理解产生偏差、让大家觉得“不应该是这样”的情况发生。
+                    </p>
+                </div>
+            </div>
+
+            <img src="https://deco.btm-m.site/deco_5.webp" alt="DECO*27 Portrait 5" class="w-full h-auto m3-image-card my-12 object-cover">
+
+
+            <!-- Q&A 8 -->
+            <h3 class="text-3xl font-bold text-m3-primary mb-8 mt-16 leading-tight">已经完成了一整年的歌曲创作</h3>
+
+            <div class="space-y-8">
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──结束了梦寐以求的「Decomiku LIVE」，关于今后的活动有什么打算吗？
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        今后啊。当然，演唱会不想就办这一次，希望还能继续下去。另外就是歌曲制作。其实，接下来的1年内要发布的新曲制作已经全部完成了。
+                    </p>
+                </div>
+
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──在进行如此庞大的演唱会制作的同时，1年后的歌曲已经完成了！？
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        是的。因为一旦开始考虑“想要好好制作MV”之类的，交曲的时间就必须得大大提前。虽然顺序可能前后有调整，但确实已经准备好一年的份了。在这次「Decomiku LIVE」的调音中，我有了和过去的歌曲面对面的时间，这其实非常有趣。我觉得把现在和过去的曲风混合一下也许会很有趣，于是就创作了几首歌。相信能向大家展示一个全新的DECO*27。
+                    </p>
+                </div>
+            </div>
+
+            <img src="https://deco.btm-m.site/deco_6.webp" alt="DECO*27 Portrait 6" class="w-full h-auto m3-image-card my-12 object-cover">
+
+            <div class="space-y-8">
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──就像以前的歌曲一样，将来也许会与演唱会产生联系……
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        当然有可能。但是，我想在这里明确声明一点，请不要因为2027年是“27（Ni-na）”年，就理所当然地认为我们在2027年会举办演唱会哦（笑）。因为准备工作超级花时间，说实话一年一次的节奏真的很难。虽然不能说作为补偿，但这次的「Decomiku LIVE」看来是有望制成光盘版（圆盘化）送到大家手中的，所以请满怀期待地等待吧。
+                    </p>
+                </div>
+
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──听到您没有十多年前感受到的那种“燃烧殆尽（职业倦怠）”，我就放心了。
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        已经没问题了（笑）。在写歌方面，我是那种不随情绪起伏，能够淡定持续创作的类型。如果是那种“自己没精神的时候就写不出歌”，我作为专业人士无法原谅这样的自己，我也不希望我的情绪高低影响到我的歌曲。我一直在不断挑战新事物的同时，保持着写歌的节奏。
+                    </p>
+                </div>
+
+                <div>
+                    <p class="font-bold text-m3-primary mb-3 text-lg flex gap-2">
+                        <span class="material-symbols-rounded mt-0.5 text-xl">forum</span>
+                        ──在演唱会之外，DECO*27先生有什么想达成或挑战的事情吗？
+                    </p>
+                    <p class="text-m3-onSurface leading-relaxed text-lg">
+                        有一件，但这还不能说。因为是打算慢慢推进的事情。如果有一天能向大家宣布好消息的话我会很高兴的。顺便提一下，绝对不是我要开始自己唱歌了，所以请大家放心。
+                    </p>
+                </div>
+            </div>
+
+            <!-- Mega Live Gallery -->
+            <div class="mt-16 bg-m3-surfaceContainer rounded-[32px] p-6 shadow-inner">
+                <div class="flex items-center gap-2 mb-6 text-m3-primary font-bold">
+                    <span class="material-symbols-rounded">photo_camera</span>
+                    <span class="uppercase tracking-widest text-sm">Live Photo Gallery</span>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-2 md:gap-4">
+                    <img src="https://deco.btm-m.site/live_gallery_small_1.webp" alt="Gallery 1" class="w-full aspect-square object-cover rounded-2xl hover:scale-[1.02] transition">
+                    <img src="https://deco.btm-m.site/live_gallery_small_2.webp" alt="Gallery 2" class="w-full aspect-square object-cover rounded-2xl hover:scale-[1.02] transition">
+                    <img src="https://deco.btm-m.site/live_gallery_small_3.avif" alt="Gallery 3" class="w-full aspect-square object-cover rounded-2xl hover:scale-[1.02] transition">
+                    <img src="https://deco.btm-m.site/live_gallery_small_4.avif" alt="Gallery 4" class="w-full aspect-square object-cover rounded-2xl hover:scale-[1.02] transition">
+                    <img src="https://deco.btm-m.site/live_gallery_small_5.jpg" alt="Gallery 5" class="w-full aspect-square object-cover rounded-2xl hover:scale-[1.02] transition">
+                    <img src="https://deco.btm-m.site/live_gallery_small_6.webp" alt="Gallery 6" class="w-full aspect-square object-cover rounded-2xl hover:scale-[1.02] transition">
+                    <img src="https://deco.btm-m.site/live_gallery_small_7.jpg" alt="Gallery 7" class="w-full aspect-square object-cover rounded-2xl hover:scale-[1.02] transition">
+                    <img src="https://deco.btm-m.site/live_gallery_small_8.webp" alt="Gallery 8" class="w-full aspect-square object-cover rounded-2xl hover:scale-[1.02] transition">
+                    <img src="https://deco.btm-m.site/live_gallery_small_9.webp" alt="Gallery 9" class="w-full aspect-square object-cover rounded-2xl hover:scale-[1.02] transition">
+                    <div class="col-span-2 md:col-span-3">
+                        <img src="https://deco.btm-m.site/live_gallery_big.webp" alt="Gallery Big" class="w-full h-auto object-cover rounded-2xl hover:scale-[1.01] transition">
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Profile & Release Info -->
+        <section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="bg-m3-surfaceContainerHigh rounded-[32px] p-8 md:p-12 shadow-sm">
+                <div class="flex items-center gap-3 mb-8 border-b border-m3-outline/20 pb-4">
+                    <span class="material-symbols-rounded text-3xl text-m3-primary">person</span>
+                    <h2 class="text-3xl font-black text-m3-onSurface">简介</h2>
+                </div>
+                
+                <div class="flex flex-col md:flex-row gap-12 items-start">
+                    <div class="flex-1 space-y-4">
+                        <h3 class="text-2xl font-bold text-m3-onSurface">DECO*27</h3>
+                        <p class="text-m3-onSurfaceVariant leading-relaxed">
+                            不仅是艺人，也是为其他众多音乐人提供作词、作曲的音乐制作人。以摇滚和电子为基础的无流派混合音乐，搭配流行且洗脑的旋律，以及独特的文字游戏，获得了10代到20代年轻人的支持。2008年10月开始在视频分享网站上投稿使用VOCALOID制作的作品。至今为止公开的DECO*27相关歌曲视频总播放量超过15亿次。
+                        </p>
+                        <p class="text-m3-onSurfaceVariant leading-relaxed">
+                            在为各种艺人提供乐曲、担任「MILGRAM」音乐制作人的同时，也持续发表作为活动原点的VOCALOID歌曲。此外，2026年他在东京国立代代木竞技场第一体育馆举办了由他担任制作人的初音未来・Decomiku的首场3D个人演唱会「Decomiku LIVE starring 初音未来『Hello』Produced by DECO*27 / OTOIRO」。
+                        </p>
+                    </div>
+
+                    <!-- Release Info Card -->
+                    <div class="w-full md:w-80 bg-m3-surfaceVariant rounded-3xl p-6 shadow-inner shrink-0">
+                        <img src="https://ai5.btm-m.site/cover.jpg" alt="Release Cover" class="w-full aspect-square object-cover rounded-xl mb-6 shadow-md">
+                        <h4 class="font-bold text-lg text-m3-onSurfaceVariant mb-2">DECO*27「愛言葉V feat. 初音ミク」（配信）</h4>
+                        <p class="text-m3-onSurfaceVariant text-sm mb-1">
+                            <span class="material-symbols-rounded text-base align-middle mr-1">calendar_today</span>
+                            2026年2月15日（日）配信開始
+                        </p>
+                        <p class="text-m3-onSurfaceVariant text-sm mb-6">
+                            <span class="material-symbols-rounded text-base align-middle mr-1">business</span>
+                            OTOIRO
+                        </p>
+                        <a href="https://nodee.net/a/uzkzn4exa8ym" target="_blank" class="block text-center bg-m3-primary text-m3-onPrimary py-3 rounded-full font-bold hover:brightness-110 transition shadow-sm">
+                            前往收听
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-m3-surfaceContainerHigh py-8 text-center border-t border-m3-outline/20">
+        <p class="text-m3-onSurfaceVariant text-sm font-medium">© 2026 DECO*27 / OTOIRO / CFM</p>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="fixed inset-0 z-[100] hidden items-center justify-center bg-m3-bg/90 backdrop-blur-sm p-4 cursor-zoom-out transition-opacity duration-300 opacity-0" onclick="closeLightbox()">
+        <img id="lightbox-img" src="" alt="Enlarged view" class="max-w-full max-h-full rounded-2xl shadow-2xl transition-transform duration-300 transform scale-95" onclick="event.stopPropagation()">
+        <button class="absolute top-6 right-6 text-m3-onBg bg-m3-surfaceContainerHigh rounded-full p-2 hover:bg-m3-surfaceVariant transition shadow-md" onclick="closeLightbox(event)">
+            <span class="material-symbols-rounded">close</span>
+        </button>
+    </div>
+
+    <script>
+        function openLightbox(src) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            lightboxImg.src = src;
+            lightbox.classList.remove('hidden');
+            lightbox.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+            
+            // Trigger animation
+            requestAnimationFrame(() => {
+                lightbox.classList.remove('opacity-0');
+                lightboxImg.classList.remove('scale-95');
+                lightboxImg.classList.add('scale-100');
+            });
+        }
+
+        function closeLightbox(e) {
+            if (e) e.stopPropagation();
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            
+            lightbox.classList.add('opacity-0');
+            lightboxImg.classList.remove('scale-100');
+            lightboxImg.classList.add('scale-95');
+            document.body.style.overflow = '';
+            
+            setTimeout(() => {
+                lightbox.classList.add('hidden');
+                lightbox.classList.remove('flex');
+            }, 300);
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const images = document.querySelectorAll('img');
+            images.forEach(img => {
+                img.classList.add('cursor-zoom-in');
+                img.addEventListener('click', () => openLightbox(img.src));
+            });
+        });
+    </script>
+</body>
+</html>
